@@ -1,0 +1,22 @@
+# Mengabaikan folder library raksasa
+node_modules/
+
+# Mengabaikan hasil build
+dist/
+build/
+
+# Mengabaikan file rahasia (API Key)
+.env
+.env.local
+
+# Mengabaikan data user dan uploads
+server/data.json
+server/uploads/
+
+# Mengabaikan file sistem (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Mengabaikan log error
+npm-debug.log*
+yarn-debug.log*
